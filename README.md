@@ -83,13 +83,11 @@ CAPSTONE/
 
 Alternatively, open `index.html` directly in a web browser.
 
-## 6. GitHub Repository & Optional GitHub Pages Link
+## 6. GitHub Repository & Live Website
 
-The project files can be uploaded to a GitHub repository.
+The project is hosted on GitHub. The website can also be accessed online through GitHub Pages.
 
-If GitHub Pages is enabled, the website can be accessed using:
-
-https://<vaishnvii90>.github.io/<Vaishnavi-Pandey-LAB-5->/
+**Live Website:** https://vaishnvii90.github.io/Vaishnavi-Pandey-LAB-5-/
 
 
 ---
