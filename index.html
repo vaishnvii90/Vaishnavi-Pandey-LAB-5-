@@ -1,0 +1,551 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plate & Pepper | Discover Good Food</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,600&display=swap" rel="stylesheet">
+</head>
+
+<body id="top">
+
+    <!-- NAVBAR -->
+    <header class="navbar" id="home">
+        <div class="nav-container">
+
+            <a href="#home" class="logo">
+                plate<span>&</span>pepper.
+            </a>
+
+            <nav>
+                <a href="#home" class="active">Home</a>
+                <a href="#categories">Categories</a>
+                <a href="#restaurants">Restaurants</a>
+                <a href="#deals">Offers</a>
+                <a href="#reviews">Reviews</a>
+            </nav>
+
+            <div class="nav-right">
+                <a href="#contact" class="contact-link">Contact</a>
+                <a href="#restaurants" class="button nav-button">Order Now ↗</a>
+            </div>
+
+        </div>
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+
+        <div class="hero-container">
+
+            <div class="hero-content">
+
+                <p class="eyebrow">
+                    <span class="dot"></span>
+                    YOUR NEXT FAVOURITE MEAL IS HERE
+                </p>
+
+                <h1>
+                    Good food.<br>
+                    <span>Great mood.</span>
+                </h1>
+
+                <p class="hero-description">
+                    From comfort classics to exciting new flavours,
+                    discover food that makes every moment delicious.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#restaurants" class="button primary-button">Explore Food →</a>
+                    <a href="#categories" class="button outline-button">Discover Menu</a>
+                </div>
+
+                <div class="hero-stats">
+                    <div>
+                        <h3>4.9/5</h3>
+                        <p>Customer rating</p>
+                    </div>
+
+                    <div class="stat-divider"></div>
+
+                    <div>
+                        <h3>30 min</h3>
+                        <p>Average delivery</p>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <div class="hero-image-area">
+
+                <img
+                    src="images/hero.jpeg"
+                    alt="Freshly prepared colourful meal"
+                    class="hero-image"
+                >
+
+                <div class="floating-card chef-card">
+                    <span class="floating-icon">✦</span>
+                    <div>
+                        <h4>Chef's Special</h4>
+                        <p>Made with love</p>
+                    </div>
+                </div>
+
+                <div class="floating-card fresh-card">
+                    <span>✦</span>
+                    Freshly made, always loved
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- FOOD FINDER -->
+        <div class="food-finder">
+
+            <div class="finder-item location-item">
+                <span class="finder-icon">◎</span>
+                <div>
+                    <h4>Delivery Location</h4>
+                    <input type="text" placeholder="Enter your location">
+                </div>
+            </div>
+
+            <div class="finder-item category-item">
+                <span class="finder-icon">☷</span>
+                <div>
+                    <h4>Food Category</h4>
+                    <select>
+                        <option>All Categories</option>
+                        <option>Italian</option>
+                        <option>Indian</option>
+                        <option>Chinese</option>
+                        <option>Healthy Food</option>
+                        <option>Desserts</option>
+                    </select>
+                </div>
+            </div>
+
+            <a href="#restaurants" class="button finder-button">Find Food →</a>
+
+        </div>
+
+    </section>
+
+
+    <!-- WHAT'S ON YOUR PLATE -->
+    <section class="section categories-section" id="categories">
+
+        <div class="section-heading">
+            <div>
+                <p class="section-label">A WORLD OF FLAVOURS</p>
+                <h2>What's on your <span>plate?</span></h2>
+                <p class="section-subtitle">
+                    A little bit of everything, because good food comes in every flavour.
+                </p>
+            </div>
+        </div>
+
+        <div class="category-grid">
+
+            <a href="#restaurants" class="category-card">
+                <img src="images/pizza.jpeg" alt="Pizza">
+                <div class="category-overlay">
+                    <h3>Italian</h3>
+                    <span>Explore flavour →</span>
+                </div>
+            </a>
+
+            <a href="#restaurants" class="category-card">
+                <img src="images/indian-food.jpeg" alt="Indian food">
+                <div class="category-overlay">
+                    <h3>Indian</h3>
+                    <span>Explore flavour →</span>
+                </div>
+            </a>
+
+            <a href="#restaurants" class="category-card">
+                <img src="images/healthy-food.jpeg" alt="Healthy food">
+                <div class="category-overlay">
+                    <h3>Healthy</h3>
+                    <span>Explore flavour →</span>
+                </div>
+            </a>
+
+            <a href="#restaurants" class="category-card">
+                <img src="images/dessert.jpeg" alt="Dessert">
+                <div class="category-overlay">
+                    <h3>Desserts</h3>
+                    <span>Explore flavour →</span>
+                </div>
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- RESTAURANTS -->
+    <section class="section restaurants-section" id="restaurants">
+
+        <div class="section-heading">
+            <div>
+                <p class="section-label">HANDPICKED FOR YOU</p>
+                <h2>Explore our <span>favourites.</span></h2>
+            </div>
+
+            <a href="#deals" class="text-link">Discover more ↗</a>
+        </div>
+
+        <div class="restaurant-grid">
+
+            <article class="restaurant-card">
+                <div class="restaurant-image">
+                    <img src="images/grilled-food.jpeg" alt="Grilled food">
+                    <span class="food-tag">POPULAR</span>
+                </div>
+
+                <div class="restaurant-info">
+                    <div class="restaurant-title">
+                        <h3>The Urban Kitchen</h3>
+                        <span class="rating">★ 4.9</span>
+                    </div>
+
+                    <p>Continental • Italian • North Indian</p>
+
+                    <div class="restaurant-meta">
+                        <span>◷ 25–30 min</span>
+                        <span>₹250 for two</span>
+                    </div>
+                </div>
+            </article>
+
+
+            <article class="restaurant-card">
+                <div class="restaurant-image">
+                    <img src="images/pizza.jpeg" alt="Fresh pizza">
+                    <span class="food-tag">BESTSELLER</span>
+                </div>
+
+                <div class="restaurant-info">
+                    <div class="restaurant-title">
+                        <h3>Slice of Heaven</h3>
+                        <span class="rating">★ 4.8</span>
+                    </div>
+
+                    <p>Pizza • Italian • Fast Food</p>
+
+                    <div class="restaurant-meta">
+                        <span>◷ 20–25 min</span>
+                        <span>₹300 for two</span>
+                    </div>
+                </div>
+            </article>
+
+
+            <article class="restaurant-card">
+                <div class="restaurant-image">
+                    <img src="images/hero.jpeg" alt="Fresh healthy meal">
+                    <span class="food-tag">FRESH PICK</span>
+                </div>
+
+                <div class="restaurant-info">
+                    <div class="restaurant-title">
+                        <h3>Green Bowl Co.</h3>
+                        <span class="rating">★ 4.7</span>
+                    </div>
+
+                    <p>Healthy Food • Salads • Bowls</p>
+
+                    <div class="restaurant-meta">
+                        <span>◷ 20–30 min</span>
+                        <span>₹220 for two</span>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- BIG CRAVINGS, LITTLE PRICES -->
+    <section class="deals-hero" id="deals">
+
+        <div class="deals-content">
+
+            <p class="deals-eyebrow">A LITTLE SOMETHING FOR YOU</p>
+
+            <h2>
+                Big cravings.<br>
+                <span>Little prices.</span>
+            </h2>
+
+            <p>
+                Make room for more of the food you love.
+                Discover delicious deals and make every order
+                a little more special.
+            </p>
+
+            <a href="#restaurants" class="deals-button">
+                Explore today's picks ↗
+            </a>
+
+            <p class="deals-bottom-text">
+                GOOD FOOD IS ALWAYS A GOOD IDEA.
+            </p>
+
+        </div>
+
+        <div class="deals-image">
+
+            <img
+                src="images/pizza-deals.jpeg"
+                alt="Delicious freshly baked pizza"
+            >
+
+            <div class="deals-badge">
+                <span>DELICIOUS</span>
+                <strong>DEALS</strong>
+                <span>INSIDE ✦</span>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- A LITTLE SOMETHING SPECIAL -->
+    <section class="special-section" id="special">
+
+        <div class="special-image">
+            <img
+                src="images/grilled-food.jpeg"
+                alt="Chef's specially prepared meal"
+            >
+
+            <div class="special-stamp">
+                <span>MADE WITH</span>
+                <strong>♥</strong>
+                <span>LOVE</span>
+            </div>
+        </div>
+
+        <div class="special-content">
+            <p class="section-label">SOMETHING DELICIOUS IS WAITING</p>
+
+            <h2>A little something <span>special.</span></h2>
+
+            <p class="special-tagline">Made with passion. Served with love.</p>
+
+            <p class="special-description">
+                Some meals are more than just food. They're little
+                moments of happiness, made with fresh ingredients,
+                beautiful flavours and a whole lot of love.
+            </p>
+
+            <a href="#restaurants" class="button primary-button">
+                Discover the Menu →
+            </a>
+        </div>
+
+    </section>
+
+
+    <!-- WORDS THAT MAKE US SMILE -->
+    <section class="reviews-section" id="reviews">
+
+        <div class="reviews-heading">
+            <p class="section-label">KIND WORDS, HAPPY HEARTS</p>
+            <h2>Words That Make <span>Us Smile.</span></h2>
+            <p>
+                The best part of serving good food is hearing from
+                the people who enjoy it.
+            </p>
+        </div>
+
+        <div class="review-grid">
+
+            <article class="review-card">
+                <div class="review-stars">★★★★★</div>
+
+                <p class="review-text">
+                    "Found my new favourite food spots here.
+                    The variety is amazing and discovering something
+                    different every time is the best part!"
+                </p>
+
+                <div class="review-person">
+                    <div class="review-avatar">A</div>
+                    <div>
+                        <h4>A happy food lover</h4>
+                        <p>PLATE & PEPPER COMMUNITY</p>
+                    </div>
+                </div>
+            </article>
+
+
+            <article class="review-card">
+                <div class="review-stars">★★★★★</div>
+
+                <p class="review-text">
+                    "Beautiful food, lovely choices and such a
+                    simple way to find something delicious.
+                    Definitely coming back for more!"
+                </p>
+
+                <div class="review-person">
+                    <div class="review-avatar">S</div>
+                    <div>
+                        <h4>Sarah M.</h4>
+                        <p>HAPPY CUSTOMER</p>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT US + STAY IN THE LOOP -->
+    <section class="connect-section" id="contact">
+
+        <div class="connect-container">
+
+            <div class="connect-content">
+                <p class="section-label">LET'S STAY CONNECTED</p>
+
+                <h2>Good food brings<br>
+                    us <span>together.</span>
+                </h2>
+
+                <p>
+                    Have a question or suggestion? We'd love to hear
+                    from you. And while you're here, sign up for a
+                    little food inspiration in your inbox.
+                </p>
+
+                <div class="contact-detail">
+                    <span>✉</span>
+                    <div>
+                        <h4>Email us</h4>
+                        <p>hello@plateandpepper.com</p>
+                    </div>
+                </div>
+
+                <div class="contact-detail">
+                    <span>◷</span>
+                    <div>
+                        <h4>Opening hours</h4>
+                        <p>Monday – Saturday, 9 AM – 6 PM</p>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="connect-form-card">
+
+                <h3>Drop us a message.</h3>
+                <p class="form-intro">We're always happy to hear from you.</p>
+
+                <form class="contact-form">
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" placeholder="Enter your name" required pattern="[A-Za-z]+" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" placeholder="Enter your email" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Your Message</label>
+                        <textarea id="message" rows="3" placeholder="Write your message here..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="button primary-button form-button">
+                        Send Message →
+                    </button>
+
+                </form>
+
+
+                <div class="newsletter-mini">
+                    <div>
+                        <h4>Stay in the loop.</h4>
+                        <p>Get fresh offers and tasty updates.</p>
+                    </div>
+
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email address" required>
+                        <button type="submit" aria-label="Sign me up">↗</button>
+                    </form>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-main">
+
+            <div class="footer-brand">
+                <a href="#home" class="logo">
+                    plate<span>&</span>pepper.
+                </a>
+
+                <p>
+                    Bringing good food and great moods
+                    a little closer to you.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h4>Explore</h4>
+                <a href="#home">Home</a>
+                <a href="#categories">Categories</a>
+                <a href="#restaurants">Restaurants</a>
+                <a href="#deals">Offers</a>
+            </div>
+
+            <div class="footer-links">
+                <h4>Get in Touch</h4>
+                <a href="#reviews">Reviews</a>
+                <a href="#contact">Contact Us</a>
+                <a href="mailto:hello@plateandpepper.com">Email Us</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 Plate & Pepper. All rights reserved.</p>
+            <p>Made with ♥ for food lovers.</p>
+        </div>
+
+    </footer>
+
+
+    <!-- BACK TO TOP -->
+    <a href="#top" class="back-to-top" aria-label="Back to top">↑</a>
+
+</body>
+</html>
