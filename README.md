@@ -83,11 +83,11 @@ CAPSTONE/
 
 Alternatively, open `index.html` directly in a web browser.
 
-## 6. GitHub Repository & Live Website
+## 6. GitHub Repository
 
-The project is hosted on GitHub. The website can also be accessed online through GitHub Pages.
+**GitHub Username:** [vaishnvii90](https://github.com/vaishnvii90)
 
-**Live Website:** https://vaishnvii90.github.io/Vaishnavi-Pandey-LAB-5-/
+**Repository:** [Vaishnavi-Pandey-LAB-5-](https://github.com/vaishnvii90/Vaishnavi-Pandey-LAB-5-)
 
 
 ---
